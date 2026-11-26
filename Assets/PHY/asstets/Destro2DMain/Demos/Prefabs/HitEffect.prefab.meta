@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3fa4f1f7b4ada0449a8d78f38e8847e0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Demos/Prefabs/HitEffect.prefab
+  uploadId: 925032

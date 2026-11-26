@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 66b41cffe7db8a34bb54cec9fb3fbad5
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Demos/Demo1.unity
+  uploadId: 925032

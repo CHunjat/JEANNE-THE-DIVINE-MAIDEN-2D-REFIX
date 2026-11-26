@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: c38b0a6170f7b7b419c3c2c0ad2acf89
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Core/Destruction Types/CircleDestruction.cs
+  uploadId: 925032

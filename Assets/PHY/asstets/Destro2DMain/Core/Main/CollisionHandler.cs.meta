@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a6483c7bdbae77c4186cbd3b87097918
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Core/Main/CollisionHandler.cs
+  uploadId: 925032

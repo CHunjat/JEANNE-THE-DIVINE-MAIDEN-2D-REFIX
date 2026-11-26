@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 85cc06dd67d78f847b096890f2223790
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Core/Destruction Types/EllipseDestruction.cs
+  uploadId: 925032

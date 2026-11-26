@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a1f4491c42c8e4741a70502de1fcf00c
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Demos/Prefabs/Scripts/SpawnDestruction.cs
+  uploadId: 925032

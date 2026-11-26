@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 757de081bdb8f18489c03cf70b366975
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Demos/Prefabs/GrowingDestructor.prefab
+  uploadId: 925032

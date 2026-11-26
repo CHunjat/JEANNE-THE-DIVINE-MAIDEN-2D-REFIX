@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f8112ec97b227c54795dcea9b207f570
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Demos/Prefabs/BasicDestructor.prefab
+  uploadId: 925032

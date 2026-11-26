@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1e1bb5cc8442a9744b8e62c93f779393
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358408
+  packageName: Destro 2D - Dynamic Sprite Destruction
+  packageVersion: 1.0.3
+  assetPath: Assets/Destro2DMain/Demos/Prefabs/Bullet.prefab
+  uploadId: 925032
